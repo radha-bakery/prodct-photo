@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BG Remove & 400x400 Photo Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <div class="brand">PHOTO TOOL</div>
+      <h1>Background Remove + 400×400 px</h1>
+      <p class="sub">Photo upload karo, background remove hoga, size 400×400 px aur file 190 KB ke andar compress hogi.</p>
+
+      <label class="upload-box" for="photoInput">
+        <input id="photoInput" type="file" accept="image/*" />
+        <span>📷 Photo select karo</span>
+        <small>JPG, PNG, WEBP supported</small>
+      </label>
+
+      <button id="processBtn" disabled>Remove BG & Resize</button>
+      <p id="status"></p>
+
+      <div class="preview-wrap">
+        <div>
+          <h3>Original</h3>
+          <img id="originalPreview" alt="Original preview" />
+        </div>
+        <div>
+          <h3>Final 400×400</h3>
+          <img id="finalPreview" alt="Final preview" />
+          <a id="downloadBtn" download="photo-400x400.jpg">Download JPG</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

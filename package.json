@@ -1,0 +1,16 @@
+{
+  "name": "bg-remove-400x400-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "formidable": "latest",
+    "sharp": "latest"
+  },
+  "devDependencies": {
+    "vercel": "latest"
+  }
+}
